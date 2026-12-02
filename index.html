@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulado JLPT N5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" id="brand">日本語 <strong>N5</strong> <span>Simulado</span></a>
+      <div class="exam-status hidden" id="examStatus">
+        <span class="part-label" id="partLabel"></span>
+        <span class="progress-label" id="progressLabel"></span>
+        <span class="timer" id="timer">00:00</span>
+        <label class="switch" title="Mostrar furigana">
+          <input type="checkbox" id="furiganaToggle" checked> <span>ふりがな</span>
+        </label>
+        <button class="btn btn-primary" id="submitBtn">Entregar</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    Simulado não oficial inspirado no formato do JLPT N5 · questões originais geradas para estudo.
+  </footer>
+
+  <!-- Banco de questões (veja DATA_FORMAT.md) -->
+  <script src="data/kanji_reading_a.js"></script>
+  <script src="data/kanji_reading_b.js"></script>
+  <script src="data/kanji_reading_c.js"></script>
+  <script src="data/orthography_a.js"></script>
+  <script src="data/orthography_b.js"></script>
+  <script src="data/context_a.js"></script>
+  <script src="data/context_b.js"></script>
+  <script src="data/paraphrase.js"></script>
+  <script src="data/grammar_a.js"></script>
+  <script src="data/grammar_b.js"></script>
+  <script src="data/grammar_c.js"></script>
+  <script src="data/ordering.js"></script>
+  <script src="data/text_grammar.js"></script>
+  <script src="data/reading_short.js"></script>
+  <script src="data/reading_mid_info.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
